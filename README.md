@@ -218,3 +218,8 @@ El proyecto incluye un pipeline de GitHub Actions (`.github/workflows/ci.yml`) q
 
 Este proyecto es de uso educativo.
 
+## Fuente
+
+Este proyecto fue clonado y modificado a partir de: [ArquitecturaSoftwareXavicrip/NCapas](https://github.com/ArquitecturaSoftwareXavicrip/NCapas)
+
+

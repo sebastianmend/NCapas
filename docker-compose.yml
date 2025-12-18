@@ -11,7 +11,13 @@ services:
       - "8000:8000"
     environment:
       - DEBUG=1
+      - DEBUG=1
       - SECRET_KEY=django-insecure-change-in-production
+      - POSTGRES_DB=eventos_db
+      - POSTGRES_USER=eventos_user
+      - POSTGRES_PASSWORD=eventos_pass
+      - POSTGRES_HOST=db
+      - POSTGRES_PORT=5432
     depends_on:
       - db
     restart: unless-stopped
